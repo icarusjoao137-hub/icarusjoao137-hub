@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="100%" height="300">
+  <defs>
+    <pattern id="hazard" width="20" height="20" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="20" fill="#ff0015" fill-opacity="0.18" />
+    </pattern>
+
+    <filter id="red-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .titulo {
+        font-family: 'Impact', 'Arial Black', sans-serif;
+        font-weight: 900;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+      }
+      .subtitulo {
+        font-family: 'Consolas', 'Courier New', monospace;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+      @keyframes corey-headbang {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        25% { transform: translate(-3px, 6px) rotate(-4deg); }
+        50% { transform: translate(2px, 11px) rotate(3deg); }
+        75% { transform: translate(-2px, 4px) rotate(-2deg); }
+      }
+      @keyframes corey-scream {
+        0%, 40%, 100% { transform: scaleY(0.35); }
+        50%, 85% { transform: scaleY(1.25); }
+      }
+      @keyframes eye-pulse {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      @keyframes glitch-text {
+        0%, 92%, 100% { transform: translate(0, 0); }
+        94% { transform: translate(-3px, 1px); }
+        96% { transform: translate(3px, -1px); }
+        98% { transform: translate(-2px, 0px); }
+      }
+
+      #corey-head {
+        transform-origin: 710px 165px;
+        animation: corey-headbang 1.8s ease-in-out infinite;
+      }
+      #corey-mouth {
+        transform-origin: 710px 168px;
+        animation: corey-scream 1.8s ease-in-out infinite;
+      }
+      .corey-eye {
+        animation: eye-pulse 1.2s infinite;
+      }
+      .glitch {
+        animation: glitch-text 3.5s infinite;
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="300" fill="#09090b" />
+  <rect width="900" height="300" fill="url(#hazard)" />
+
+  <rect x="6" y="6" width="888" height="288" fill="none" stroke="#27272a" stroke-width="2" />
+  <rect x="0" y="0" width="8" height="300" fill="#ff0015" />
+  <rect x="892" y="0" width="8" height="300" fill="#ff0015" />
+  <line x1="0" y1="296" x2="900" y2="296" stroke="#ff0015" stroke-width="4" />
+
+  <g transform="translate(710, 150)" opacity="0.22" stroke="#ff0015" stroke-width="2.5" fill="none">
+    <circle r="118" />
+    <circle r="110" stroke-dasharray="6 4" />
+    <polygon points="0,-115 74,88 -113,-20 113,-20 -74,88" />
+    <polygon points="0,115 74,-88 -113,20 113,20 -74,-88" />
+  </g>
+
+  <g transform="translate(28, 32)" fill="#f4f4f5" opacity="0.8">
+    <rect x="0" y="0" width="3" height="34" />
+    <rect x="6" y="0" width="1" height="34" />
+    <rect x="10" y="0" width="4" height="34" />
+    <rect x="17" y="0" width="2" height="34" />
+    <rect x="22" y="0" width="1" height="34" />
+    <rect x="26" y="0" width="5" height="34" />
+    <rect x="34" y="0" width="2" height="34" />
+    <rect x="39" y="0" width="3" height="34" />
+    <rect x="45" y="0" width="1" height="34" />
+    <rect x="49" y="0" width="4" height="34" />
+    <text x="58" y="23" fill="#ff0015" class="subtitulo" font-size="13">// #8 • IOWA / WANYK ESTÉTICA</text>
+  </g>
+
+  <g transform="translate(28, 118)" class="glitch">
+    <text x="0" y="0" fill="#f4f4f5" class="titulo" font-size="42">ICARO JOÃO</text>
+    <text x="0" y="48" fill="#ff0015" class="titulo" font-size="44" filter="url(#red-glow)">DUTRA FERREIRA</text>
+  </g>
+
+  <rect x="28" y="184" width="460" height="2" fill="#ff0015" />
+
+  <text x="28" y="214" fill="#d4d4d8" class="subtitulo" font-size="15">
+    &gt; TÉCNICO EM INFORMÁTICA PARA INTERNET (SENAI)
+  </text>
+  <text x="28" y="240" fill="#a1a1aa" class="subtitulo" font-size="14">
+    &gt; DEV WEB • HTML / CSS / JS • CRIADOR DE DISTRITO VIOLENTO
+  </text>
+
+  <g id="corey-character">
+    <path d="M605 300 C612 232, 655 212, 710 212 C765 212, 808 232, 815 300 Z" fill="#99000d" stroke="#09090b" stroke-width="3" />
+    <path d="M665 216 L710 258 L755 216" fill="none" stroke="#09090b" stroke-width="4" />
+    <line x1="710" y1="258" x2="710" y2="300" stroke="#18181b" stroke-width="4" />
+    <g transform="translate(632, 252) rotate(-12)" fill="#09090b">
+      <rect x="0" y="0" width="2" height="18" />
+      <rect x="4" y="0" width="4" height="18" />
+      <rect x="10" y="0" width="1" height="18" />
+      <rect x="14" y="0" width="3" height="18" />
+      <rect x="19" y="0" width="2" height="18" />
+    </g>
+
+    <rect x="688" y="182" width="44" height="38" rx="6" fill="#121215" />
+
+    <g id="corey-head">
+      <path d="M654 115 L644 76 L666 90 L674 56 L694 82 L712 48 L728 82 L748 58 L756 90 L776 78 L766 115 Z" fill="#1c1917" stroke="#09090b" stroke-width="2" />
+      <path d="M660 102 C660 72, 682 62, 710 62 C738 62, 760 72, 760 102 L755 162 C751 190, 732 204, 710 204 C688 204, 669 190, 665 162 Z" fill="#e4e4e7" stroke="#18181b" stroke-width="3" />
+      <path d="M668 112 Q686 98 702 114 Q686 128 668 112 Z" fill="#09090b" />
+      <path d="M752 112 Q734 98 718 114 Q734 128 752 112 Z" fill="#09090b" />
+      <ellipse cx="686" cy="113" rx="7" ry="4" fill="#ff0015" class="corey-eye" filter="url(#red-glow)" />
+      <ellipse cx="734" cy="113" rx="7" ry="4" fill="#ff0015" class="corey-eye" filter="url(#red-glow)" />
+      <path d="M663 132 L680 136 M669 128 L667 140 M675 130 L673 142" stroke="#18181b" stroke-width="2.2" />
+      <path d="M757 132 L740 136 M751 128 L753 140 M745 130 L747 142" stroke="#18181b" stroke-width="2.2" />
+      <line x1="710" y1="64" x2="710" y2="96" stroke="#71717a" stroke-width="1.5" stroke-dasharray="3 3" />
+      <path d="M704 138 L710 124 L716 138 Z" fill="#18181b" />
+      <g id="corey-mouth">
+        <path d="M680 166 Q710 182 740 166 Q710 156 680 166 Z" fill="#09090b" stroke="#ff0015" stroke-width="1.8" />
+        <line x1="690" y1="160" x2="690" y2="174" stroke="#e4e4e7" stroke-width="2" />
+        <line x1="700" y1="159" x2="700" y2="176" stroke="#e4e4e7" stroke-width="2" />
+        <line x1="710" y1="158" x2="710" y2="177" stroke="#e4e4e7" stroke-width="2" />
+        <line x1="720" y1="159" x2="720" y2="176" stroke="#e4e4e7" stroke-width="2" />
+        <line x1="730" y1="160" x2="730" y2="174" stroke="#e4e4e7" stroke-width="2" />
+      </g>
+    </g>
+
+    <line x1="710" y1="196" x2="710" y2="300" stroke="#52525b" stroke-width="5" />
+    <rect x="702" y="182" width="16" height="22" rx="4" fill="#27272a" stroke="#a1a1aa" stroke-width="1.5" />
+    <circle cx="710" cy="178" r="11" fill="#3f3f46" stroke="#ff0015" stroke-width="1.8" />
+  </g>
+</svg>
